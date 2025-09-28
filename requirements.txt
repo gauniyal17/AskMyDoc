@@ -1,0 +1,45 @@
+# Core Framework
+langchain 
+streamlit
+fastapi
+uvicorn
+langserve
+sse_starlette
+
+# Environment & Utils
+python-dotenv
+ipykernel
+beautifulsoup4
+
+# LangChain Components
+langchain_community
+langchain_core
+langchain-text-splitters
+langchain_huggingface
+langchain_groq
+langchain-openai
+langchain_chroma
+
+# Document Processing
+pypdf
+pypdf2
+pymupdf
+python-docx
+unstructured[docx]
+unstructured[pptx]
+unstructured[excel]
+unstructured[csv]
+pandas
+openpyxl
+xlrd
+msoffcrypto-tool
+
+# Vector Databases
+chromadb
+faiss-cpu
+
+# ML & Embeddings
+sentence_transformers
+
+# Research
+arxiv
